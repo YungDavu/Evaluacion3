@@ -1,0 +1,38 @@
+/* =========================================
+   index.css - Estilos Globales de la App
+   ========================================= */
+
+:root {
+  /* Variables de fuentes modernas y limpias */
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Colores de la marca (opcional, por si quieres usarlos fuera de Bootstrap) */
+  --primary-color: #0d6efd;
+  --bg-color: #f4f7f6; /* Un gris-azulado muy suave para el fondo general */
+}
+
+/* Reseteo del body para asegurar que ocupe toda la pantalla */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: #212529;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Asegurar que el div raíz de React ocupe el alto completo */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Quitar subrayado por defecto en todos los enlaces */
+a {
+  text-decoration: none;
+}
